@@ -1,0 +1,11 @@
+pygame-ce==2.5.8
+
+
+#import getpass
+#import hashlib
+
+#pin = getpass.getpass("新管理員 PIN（4 位數）：")
+#if len(pin) != 4 or not pin.isascii() or not pin.isdigit():
+#    raise ValueError("請輸入 4 位 ASCII 數字")
+
+#print(hashlib.sha256(b"fi-pr-admin-pin-v1:" + pin.encode("ascii")).hexdigest())
