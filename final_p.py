@@ -173,7 +173,7 @@ DESSERT_RECIPES = {
     "法式草莓鮮奶油蛋糕": {
         "ingredients": ["海綿蛋糕", "打發鮮奶油", "新鮮草莓"],
         "tags": ["甜食", "水果", "奶製品", "常溫"],
-        "base_score": 24,
+        "base_score": 25,
         "image": "strawberry_cake",
     },
     "蜂蜜檸檬雪酪": {
@@ -188,7 +188,7 @@ DESSERT_RECIPES = {
         "base_score": 25,
         "image": "pudding",
     },
-    "古典熔岩巧克力": {
+    "金典熔岩巧克力": {
         "ingredients": ["黑巧克力", "無鹽奶油", "雞蛋","金箔"],
         "tags": ["甜食", "濃郁", "奶製品", "熱食"],
         "base_score": 30,
@@ -197,7 +197,7 @@ DESSERT_RECIPES = {
     "宇治抹茶冰淇淋": {
         "ingredients": ["宇治抹茶粉", "牛奶基底", "香草冰淇淋"],
         "tags": ["甜食", "茶類", "微苦", "冰涼", "奶製品"],
-        "base_score": 27,
+        "base_score": 28,
         "image": "ice_cream",
     },
     "柳橙奶酪": {
